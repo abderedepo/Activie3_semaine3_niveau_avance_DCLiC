@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "364542629426",
+    "firebase_url": "https://activite3-a7442-default-rtdb.firebaseio.com",
+    "project_id": "activite3-a7442",
+    "storage_bucket": "activite3-a7442.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364542629426:android:23718a3a1abbb093cd4e2b",
+        "android_client_info": {
+          "package_name": "com.example.magazine_infos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOspLV-_MVtq4LWmI3G2u_r2Or2n0wm14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:364542629426:android:dab59affed8e19b6cd4e2b",
+        "android_client_info": {
+          "package_name": "com.example.testfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOspLV-_MVtq4LWmI3G2u_r2Or2n0wm14"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

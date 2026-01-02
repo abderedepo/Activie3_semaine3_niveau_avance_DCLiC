@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "849863607436",
+    "project_id": "magazine-infos-4463f",
+    "storage_bucket": "magazine-infos-4463f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:849863607436:android:3fb6b1b25005d36c03a7a9",
+        "android_client_info": {
+          "package_name": "com.example.magazine_infos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBw5-gP7dAqPXYbpAwu8gDxf4Bw1FvBziQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
